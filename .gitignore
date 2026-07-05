@@ -1,0 +1,42 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Logs and reports
+*.log
+*.rpt
+*.jou
+*.tmp
+
+# Simulation outputs
+*.vcd
+*.fst
+*.wlf
+*.vvp
+
+# FPGA build outputs
+outflow/
+db/
+work/
+incremental_db/
+*.bit
+*.bin
+*.hex
+*.sof
+*.pof
+*.fs
+
